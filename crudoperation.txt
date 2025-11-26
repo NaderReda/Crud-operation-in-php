@@ -1,0 +1,5 @@
+database----->crudoperation
+table------->crud
+
+project contain 5 pages
+connect.php,user.php,display.php,delete.php,update.php.
